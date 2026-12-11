@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-[#F4F8FC] text-[#0B1F3A] dark:bg-[#081222] dark:text-slate-100 transition-colors duration-200;
+  }
+}
+
+.tg-card {
+  @apply bg-white dark:bg-[#0F1D32] border border-slate-200/80 dark:border-slate-800 rounded-2xl shadow-card;
+}
+
+.tg-input {
+  @apply w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#0B1628] px-3.5 py-2.5 text-sm text-navy-900 dark:text-slate-100 placeholder-slate-400 focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-500/20 transition;
+}
+
+.tg-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold px-4 py-2.5 text-sm shadow-sm transition active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.tg-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#0F1D32] hover:bg-slate-50 dark:hover:bg-slate-800 text-navy-900 dark:text-slate-100 font-medium px-4 py-2.5 text-sm transition active:scale-[0.99] disabled:opacity-50;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full;
+}
